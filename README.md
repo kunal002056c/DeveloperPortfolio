@@ -3,7 +3,7 @@
 Capstone project for CS Fundamentals by Kunal (2601060079).
 
 - GitHub: https://github.com/kunal002056c
-- LinkedIn: https://www.linkedin.com/in/Kunal .
+- LinkedIn: https://www.linkedin.com/in/kunal0432
 - Live site: https://kunal002056c.github.io/DeveloperPortfolio
 
 ## Sections
